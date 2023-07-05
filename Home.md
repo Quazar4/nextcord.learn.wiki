@@ -15,4 +15,8 @@
 
 1) Subclass commands.Bot() in a class called NewBot()
 
-2) 
+2) Prefix and intents are defined as the required arguments in the NewBot class in the __init__() method
+
+3) super().__init__() inherits the commands.Bot() class with the necessary arguments: prefix and intents
+
+4) intents is defined and the instance of the NewBot() class is created which takes 2 arguments: prefix (as a string) and intents
