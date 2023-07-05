@@ -20,3 +20,5 @@
 3) super().__init__() inherits the commands.Bot() class with the necessary arguments: prefix and intents
 
 4) intents is defined and the instance of the NewBot() class is created which takes 2 arguments: prefix (as a string) and intents
+
+5) The bot fetches the token from the .env file and is run, .env files are secure and can only be accessed by the creator to ensure privacy
