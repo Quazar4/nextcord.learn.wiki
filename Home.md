@@ -1,5 +1,5 @@
 
-### In this code we:
+### In basic.py code we:
 
 1) Declare the intents variable and set them to either default or all. Intents can also be enabled individually as shown below with intents.typing. For more information refer to the documentation: https://docs.nextcord.dev/en/stable/intents.html
 
