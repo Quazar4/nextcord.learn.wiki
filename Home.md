@@ -10,3 +10,9 @@
 4) Create a command that greets the user who uses the command
 
 5) Run the bot, replace TOKEN with your actual token set in the discord developer portal
+
+### In advance.py we:
+
+1) Subclass commands.Bot() in a class called NewBot()
+
+2) 
